@@ -355,3 +355,13 @@ SELECT * FROM save_state;
 SELECT * FROM inventario_item;
 ```[cite: 3]
 Exibindo 6_script_losty_city.sql…
+
+SELECT
+  j.nickname,
+  c.resolucao_tela,
+  c.sensibilidade_mouse
+FROM jogador AS j
+INNER JOIN configuracao_jogo AS c
+    ON j.id_jogador = c.fk_jogador
+WHERE c.modo_janela = TRUE
+ORDER BY j.nickname ASC;
