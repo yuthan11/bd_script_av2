@@ -353,8 +353,8 @@ SELECT * FROM save_state;
 
 -- 10. Testar tabela inventario_item
 SELECT * FROM inventario_item;
-```[cite: 3]
-Exibindo 6_script_losty_city.sql…
+
+-- consulta da pergunta 3 do script losty city
 
 SELECT
   j.nickname,
